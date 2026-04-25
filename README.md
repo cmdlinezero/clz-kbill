@@ -1,5 +1,8 @@
 # GCP Metrics-Based Killswitch
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](/LICENSE)
+![Go](https://img.shields.io/badge/Runtime-Go-blue)
+
 A near real-time safety system designed to programmatically unlink Google Cloud projects from billing when specific cost or usage metrics exceed safe thresholds. This project prevents "cloud bill shock" by providing a stateless, automated safety net.
 
 ## 🏗 Implementation Phases
